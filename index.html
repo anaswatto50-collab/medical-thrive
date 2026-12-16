@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medical Thrive</title>
+  <!-- Montserrat Font (Full Correct URL) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            montserrat: ['Montserrat', 'sans-serif'],
+          },
+          colors: {
+            'dark-bg': '#26335D',
+            'primary': '#FC724D',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-montserrat bg-dark-bg text-white antialiased">
+
+  <!-- HEADER & HERO SECTION -->
+  <header class="relative w-full min-h-[777px] bg-dark-bg bg-[url('./images/hero-bg.png')] bg-cover bg-top bg-no-repeat overflow-hidden">
+
+    <!-- NAVBAR (1050px - Bilkul Perfect Hai) -->
+    <nav class="relative z-10 max-w-[1050px] mx-auto px-4 h-[91px] flex items-center justify-between">
+      <!-- Left: Brand + Links -->
+      <div class="flex items-center gap-12 lg:gap-[75px]">
+        <a href="#" class="text-2xl font-bold tracking-[0.1px] text-white">
+          BrandName
+        </a>
+        <ul class="hidden md:flex items-center gap-[21px] text-sm font-bold tracking-[0.2px]">
+          <li><a href="#" class="hover:text-primary transition">Home</a></li>
+          <li><a href="#" class="hover:text-primary transition">Product</a></li>
+          <li><a href="#" class="hover:text-primary transition">Pricing</a></li>
+          <li><a href="#" class="hover:text-primary transition">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Right: Login + JOIN US Button -->
+      <div class="flex items-center gap-[45px]">
+        <a href="#" class="text-sm font-bold tracking-[0.2px] hover:text-primary transition">
+          Login
+        </a>
+        <a href="#" class="bg-primary hover:bg-[#e56340] text-white text-sm font-bold tracking-[0.2px] px-[25px] py-[15px] rounded-[5px] inline-flex items-center gap-[15px] transition">
+          <span>JOIN US</span>
+          <span>&rarr;</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- HERO CONTENT (1322px taake left text BrandName se left rahe aur image se door rahe) -->
+        <div class="relative z-10 max-w-[1322px] mx-auto px-6 lg:pl-12 lg:pr-0 pt-8 pb-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+      
+      <!-- Left Column (Text & Buttons) -->
+      <div class="w-full lg:w-[573px] flex flex-col items-start gap-[30px] z-10">
+        <h5 class="text-base font-bold leading-6 tracking-[0.1px] text-white">
+          Join Us
+        </h5>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-[58px] font-bold leading-tight lg:leading-[80px] tracking-[0.2px] text-white">
+          A Great Place to Receive Care
+        </h1>
+
+        <h4 class="text-lg sm:text-[20px] font-bold leading-[30px] tracking-[0.2px] text-white max-w-[376px]">
+          DentalCare is most focused in helping you discover your most beauiful smile
+        </h4>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-wrap items-center gap-[10px]">
+          <a href="#" class="bg-primary hover:bg-[#e56340] text-white text-sm font-bold tracking-[0.2px] px-[40px] py-[15px] rounded-[5px] transition">
+            Join Us
+          </a>
+          <a href="#" class="border border-primary text-white hover:bg-primary/20 text-sm font-bold tracking-[0.2px] px-[40px] py-[15px] rounded-[5px] transition">
+            Learn More
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column (Doctor Image - Exact Size & Bottom Alignment) -->
+      <div class="w-full lg:w-[660px] flex justify-center lg:justify-end">
+        <img 
+          src="./images/hero-doctor.png" 
+          alt="Doctor Care" 
+          class="w-full max-w-[660px] lg:w-[660px] lg:max-w-none lg:-mr-10 lg:mt-4 h-auto object-contain"
+        />
+      </div>
+
+
+    </div>
+  </header>
+  <!-- SECTION 2: SEE OUR IMPRESSIONS -->
+  <section class="w-full bg-[#26335D] py-[160px] px-6">
+    <div class="max-w-[1050px] mx-auto flex flex-col items-center gap-[80px]">
+      
+      <!-- Section Header -->
+      <div class="max-w-[692px] text-center flex flex-col items-center gap-[10px]">
+        <h6 class="text-[14px] font-bold leading-[24px] tracking-[0.2px] text-[#FC724D]">
+          Practice Advice
+        </h6>
+        <h2 class="text-3xl sm:text-[40px] font-bold leading-tight sm:leading-[50px] tracking-[0.2px] text-white">
+          See Our Impressions
+        </h2>
+        <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-white max-w-[469px]">
+          Problems trying to resolve the conflict between <br class="hidden sm:inline" />
+          the two major realms of Classical physics: Newtonian mechanics
+        </p>
+      </div>
+
+      <!-- 2 Cards Row -->
+      <div class="w-full flex flex-wrap justify-center gap-[30px]">
+        
+        <!-- Card 1: Emergency Case -->
+        <div class="w-full sm:w-[328px] bg-white px-[40px] py-[35px] flex flex-col items-center text-center gap-[20px] shadow-lg">
+          <img 
+            src="./images/icon cool-icon-15.png"
+            alt="Emergency Case" 
+            class="w-[72px] h-[72px] object-contain"
+          />
+          <h5 class="text-[16px] font-bold leading-[24px] tracking-[0.1px] text-[#252B42]">
+            Emergency Case
+          </h5>
+          <!-- Red Divider Line (50px x 2px) -->
+          <div class="w-[50px] h-[2px] bg-[#E74040]"></div>
+          <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-[#737373] max-w-[136px]">
+            The gradual accumulation and small-scale..
+          </p>
+        </div>
+
+        <!-- Card 2: Quick examination -->
+        <div class="w-full sm:w-[328px] bg-white px-[40px] py-[35px] flex flex-col items-center text-center gap-[20px] shadow-lg">
+          <img 
+            src="./images/icon cool-icon-16.png"
+            alt="Quick examination" 
+            class="w-[72px] h-[72px] object-contain"
+          />
+          <h5 class="text-[16px] font-bold leading-[24px] tracking-[0.1px] text-[#252B42]">
+            Quick examination
+          </h5>
+          <!-- Red Divider Line (50px x 2px) -->
+          <div class="w-[50px] h-[2px] bg-[#E74040]"></div>
+          <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-[#737373] max-w-[136px]">
+            The gradual accumulation and small-scale..
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <!-- SECTION 3: OUR DEPARTMENT -->
+  <section class="w-full bg-[#26335D] py-[160px] px-6">
+    <div class="max-w-[1050px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-12">
+      
+      <!-- Left Column (Doctors Image Group) -->
+      <div class="w-full lg:w-[556px] flex justify-center lg:justify-start">
+        <img 
+          src="./images/col-md-6.png"
+          alt="Our Department" 
+          class="w-full max-w-[556px] h-auto object-contain"
+        />
+      </div>
+
+      <!-- Right Column (Text & Learn More Link) -->
+      <div class="w-full lg:w-[381px] flex flex-col items-start gap-[35px]">
+        <!-- Red Bar (94px x 7px) -->
+        <div class="w-[94px] h-[7px] bg-[#E74040]"></div>
+
+        <h2 class="text-3xl sm:text-[40px] font-bold leading-tight sm:leading-[50px] tracking-[0.2px] text-white">
+          Our Department
+        </h2>
+
+        <p class="text-[14px] font-bold leading-[20px] tracking-[0.2px] text-white max-w-[353px]">
+          Problems trying to resolve the conflict between the two major realms of Classical physics: Newtonian mechanics
+        </p>
+
+        <a href="#" class="text-[14px] font-bold leading-[24px] tracking-[0.2px] text-[#FC724D] hover:opacity-80 inline-flex items-center gap-[10px] transition">
+          <span>Learn More</span>
+          <span class="text-lg">&rsaquo;</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+  <!-- SECTION 4: PRODUCT CARDS (SEE OUR IMPRESSIONS) -->
+  <section class="w-full bg-[#26335D] py-[160px] px-6">
+    <div class="max-w-[1050px] mx-auto flex flex-col items-center gap-[80px]">
+      
+      <!-- Section Header -->
+      <div class="max-w-[692px] text-center flex flex-col items-center gap-[10px]">
+        <h6 class="text-[14px] font-bold leading-[24px] tracking-[0.2px] text-[#FC724D]">
+          Practice Advice
+        </h6>
+        <h2 class="text-3xl sm:text-[40px] font-bold leading-tight sm:leading-[50px] tracking-[0.2px] text-white">
+          See Our Impressions
+        </h2>
+        <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-white max-w-[469px]">
+          Problems trying to resolve the conflict between <br class="hidden sm:inline" />
+          the two major realms of Classical physics: Newtonian mechanics
+        </p>
+      </div>
+
+      <!-- 2 Product Cards Row -->
+      <div class="w-full flex flex-wrap justify-center gap-[30px]">
+        
+        <!-- Card 1: Best dental surgeons -->
+        <div class="w-full sm:w-[348px] bg-white flex flex-col overflow-hidden shadow-lg">
+          <!-- Top Image (348 x 300) -->
+          <div class="w-full h-[300px]">
+            <img 
+              src="./images/fixed-height-1.png" 
+              alt="Best dental surgeons" 
+              class="w-full h-full object-cover"
+            />
+          </div>
+
+          <!-- Card Content -->
+          <div class="px-[25px] pt-[25px] pb-[35px] flex flex-col items-start gap-[10px]">
+            
+            <!-- Department & Rating Pill -->
+            <div class="w-full flex items-center justify-between">
+              <span class="text-[14px] font-bold leading-[24px] tracking-[0.2px] text-[#FC724D]">
+                English Departement
+              </span>
+              <div class="bg-[#26335D] text-white text-[12px] font-normal px-[8px] py-[4px] rounded-[20px] inline-flex items-center gap-[5px]">
+                <span class="text-[#FFCE31]">&#9733;</span>
+                <span>4.9</span>
+              </div>
+            </div>
+
+            <!-- Title -->
+            <h5 class="text-[16px] font-bold leading-[24px] tracking-[0.1px] text-[#252B42]">
+              Best dental surgeons
+            </h5>
+
+            <!-- Description -->
+            <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-[#737373] max-w-[280px]">
+              We focus on ergonomics and meeting you where you work. It's only a keystroke away.
+            </p>
+
+            <!-- Sales Row -->
+            <div class="flex items-center gap-[10px] py-[5px] text-[#737373]">
+              <svg class="w-[16px] h-[16px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V4" />
+              </svg>
+              <span class="text-[14px] font-bold leading-[24px] tracking-[0.2px]">
+                15 Sales
+              </span>
+            </div>
+
+            <!-- Prices -->
+            <div class="flex items-center gap-[5px] py-[5px]">
+              <span class="text-[16px] font-bold leading-[24px] tracking-[0.1px] text-[#BDBDBD]">
+                $16.48
+              </span>
+              <span class="text-[16px] font-bold leading-[24px] tracking-[0.1px] text-[#0061FF]">
+                $6.48
+              </span>
+            </div>
+
+            <!-- Learn More Pill Button -->
+            <a href="#" class="mt-[5px] border border-[#FC724D] text-[#FC724D] hover:bg-[#FC724D] hover:text-white text-[14px] font-bold leading-[24px] tracking-[0.2px] px-[20px] py-[10px] rounded-[37px] inline-flex items-center gap-[10px] transition">
+              <span>Learn More</span>
+              <span class="text-lg">&rsaquo;</span>
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Card 2: Health Queries -->
+        <div class="w-full sm:w-[348px] bg-white flex flex-col overflow-hidden shadow-lg">
+          <!-- Top Image (348 x 300) -->
+          <div class="w-full h-[300px]">
+            <img 
+              src="./images/fixed-height.png" 
+              alt="Health Queries" 
+              class="w-full h-full object-cover"
+            />
+          </div>
+
+          <!-- Card Content -->
+          <div class="px-[25px] pt-[25px] pb-[35px] flex flex-col items-start gap-[10px]">
+            
+            <!-- Department & Rating Pill -->
+            <div class="w-full flex items-center justify-between">
+              <span class="text-[14px] font-bold leading-[24px] tracking-[0.2px] text-[#FC724D]">
+                English Departement
+              </span>
+              <div class="bg-[#26335D] text-white text-[12px] font-normal px-[8px] py-[4px] rounded-[20px] inline-flex items-center gap-[5px]">
+                <span class="text-[#FFCE31]">&#9733;</span>
+                <span>4.9</span>
+              </div>
+            </div>
+
+            <!-- Title -->
+            <h5 class="text-[16px] font-bold leading-[24px] tracking-[0.1px] text-[#252B42]">
+              Health Queries
+            </h5>
+
+            <!-- Description -->
+            <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-[#737373] max-w-[280px]">
+              We focus on ergonomics and meeting you where you work. It's only a keystroke away.
+            </p>
+
+            <!-- Sales Row -->
+            <div class="flex items-center gap-[10px] py-[5px] text-[#737373]">
+              <svg class="w-[16px] h-[16px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V4" />
+              </svg>
+              <span class="text-[14px] font-bold leading-[24px] tracking-[0.2px]">
+                15 Sales
+              </span>
+            </div>
+
+            <!-- Prices -->
+            <div class="flex items-center gap-[5px] py-[5px]">
+              <span class="text-[16px] font-bold leading-[24px] tracking-[0.1px] text-[#BDBDBD]">
+                $16.48
+              </span>
+              <span class="text-[16px] font-bold leading-[24px] tracking-[0.1px] text-[#0061FF]">
+                $6.48
+              </span>
+            </div>
+
+            <!-- Learn More Pill Button -->
+            <a href="#" class="mt-[5px] border border-[#FC724D] text-[#FC724D] hover:bg-[#FC724D] hover:text-white text-[14px] font-bold leading-[24px] tracking-[0.2px] px-[20px] py-[10px] rounded-[37px] inline-flex items-center gap-[10px] transition">
+              <span>Learn More</span>
+              <span class="text-lg">&rsaquo;</span>
+            </a>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
