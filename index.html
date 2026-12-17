@@ -26,129 +26,145 @@
     }
   </script>
 </head>
-<body class="font-montserrat bg-dark-bg text-white antialiased">
+<body class="font-montserrat bg-[#26335D] text-white antialiased overflow-x-hidden">
 
-  <!-- HEADER & HERO SECTION -->
-  <header class="relative w-full min-h-[777px] bg-dark-bg bg-[url('./images/hero-bg.png')] bg-cover bg-top bg-no-repeat overflow-hidden">
+  <!-- PART 1: RESPONSIVE HEADER & HERO SECTION -->
+  <header class="relative w-full min-h-screen lg:min-h-[777px] bg-[#26335D] bg-[url('./images/hero-bg.png')] bg-cover bg-top bg-no-repeat overflow-hidden">
 
-    <!-- NAVBAR (1050px - Bilkul Perfect Hai) -->
-    <nav class="relative z-10 max-w-[1050px] mx-auto px-4 h-[91px] flex items-center justify-between">
-      <!-- Left: Brand + Links -->
-      <div class="flex items-center gap-12 lg:gap-[75px]">
-        <a href="#" class="text-2xl font-bold tracking-[0.1px] text-white">
+    <!-- NAVBAR -->
+    <nav class="relative z-20 max-w-[1050px] mx-auto px-3 sm:px-6 h-[80px] sm:h-[91px] flex items-center justify-between gap-2">
+      <!-- Left: Brand + Desktop Links -->
+      <div class="flex items-center gap-6 lg:gap-[75px] min-w-0">
+        <a href="#" class="text-lg sm:text-2xl font-bold tracking-[0.1px] text-white truncate">
           BrandName
         </a>
-        <ul class="hidden md:flex items-center gap-[21px] text-sm font-bold tracking-[0.2px]">
-          <li><a href="#" class="hover:text-primary transition">Home</a></li>
-          <li><a href="#" class="hover:text-primary transition">Product</a></li>
-          <li><a href="#" class="hover:text-primary transition">Pricing</a></li>
-          <li><a href="#" class="hover:text-primary transition">Contact</a></li>
+        <ul class="hidden md:flex items-center gap-[21px] text-sm font-bold tracking-[0.2px] text-white">
+          <li><a href="#" class="hover:text-[#FC724D] transition">Home</a></li>
+          <li><a href="#" class="hover:text-[#FC724D] transition">Product</a></li>
+          <li><a href="#" class="hover:text-[#FC724D] transition">Pricing</a></li>
+          <li><a href="#" class="hover:text-[#FC724D] transition">Contact</a></li>
         </ul>
       </div>
 
-      <!-- Right: Login + JOIN US Button -->
-      <div class="flex items-center gap-[45px]">
-        <a href="#" class="text-sm font-bold tracking-[0.2px] hover:text-primary transition">
+      <!-- Right: Desktop Login + JOIN US + Mobile Hamburger Button -->
+      <div class="flex items-center gap-2 sm:gap-[45px] shrink-0">
+        <a href="#" class="hidden sm:inline-block text-sm font-bold tracking-[0.2px] text-white hover:text-[#FC724D] transition">
           Login
         </a>
-        <a href="#" class="bg-primary hover:bg-[#e56340] text-white text-sm font-bold tracking-[0.2px] px-[25px] py-[15px] rounded-[5px] inline-flex items-center gap-[15px] transition">
+        <a href="#" class="bg-[#FC724D] hover:bg-[#e56340] text-white text-[11px] sm:text-sm font-bold tracking-[0.2px] px-2.5 py-2 sm:px-[25px] sm:py-[15px] rounded-[5px] inline-flex items-center gap-1.5 sm:gap-[15px] transition shrink-0">
           <span>JOIN US</span>
           <span>&rarr;</span>
         </a>
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden text-white p-1.5 rounded focus:outline-none shrink-0">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
       </div>
     </nav>
 
-    <!-- HERO CONTENT (1322px taake left text BrandName se left rahe aur image se door rahe) -->
-        <div class="relative z-10 max-w-[1322px] mx-auto px-6 lg:pl-12 lg:pr-0 pt-8 pb-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+    <!-- MOBILE DROPDOWN MENU -->
+    <div id="mobile-menu" class="hidden md:hidden relative z-20 bg-[#26335D]/95 backdrop-blur-sm border-b border-white/10 px-6 py-6 text-white">
+      <ul class="flex flex-col items-center gap-4 text-base font-bold tracking-[0.2px]">
+        <li><a href="#" class="hover:text-[#FC724D] transition">Home</a></li>
+        <li><a href="#" class="hover:text-[#FC724D] transition">Product</a></li>
+        <li><a href="#" class="hover:text-[#FC724D] transition">Pricing</a></li>
+        <li><a href="#" class="hover:text-[#FC724D] transition">Contact</a></li>
+        <li class="sm:hidden pt-3 border-t border-white/10 w-full text-center">
+          <a href="#" class="text-[#FC724D] hover:opacity-80 transition">Login</a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- HERO CONTENT -->
+    <div class="relative z-10 max-w-[1322px] mx-auto px-4 sm:px-6 lg:pl-12 lg:pr-0 pt-6 sm:pt-8 pb-12 flex flex-col lg:flex-row items-center justify-between gap-8">
       
       <!-- Left Column (Text & Buttons) -->
-      <div class="w-full lg:w-[573px] flex flex-col items-start gap-[30px] z-10">
-        <h5 class="text-base font-bold leading-6 tracking-[0.1px] text-white">
+      <div class="w-full lg:w-[573px] flex flex-col items-center text-center lg:items-start lg:text-left gap-4 sm:gap-[30px] z-10">
+        <h5 class="text-sm sm:text-base font-bold leading-6 tracking-[0.1px] text-white">
           Join Us
         </h5>
 
-        <h1 class="text-4xl sm:text-5xl lg:text-[58px] font-bold leading-tight lg:leading-[80px] tracking-[0.2px] text-white">
+        <h1 class="text-2xl sm:text-5xl lg:text-[58px] font-bold leading-tight lg:leading-[80px] tracking-[0.2px] text-white">
           A Great Place to Receive Care
         </h1>
 
-        <h4 class="text-lg sm:text-[20px] font-bold leading-[30px] tracking-[0.2px] text-white max-w-[376px]">
+        <h4 class="text-sm sm:text-[20px] font-bold leading-relaxed sm:leading-[30px] tracking-[0.2px] text-white max-w-[376px]">
           DentalCare is most focused in helping you discover your most beauiful smile
         </h4>
 
         <!-- CTA Buttons -->
-        <div class="flex flex-wrap items-center gap-[10px]">
-          <a href="#" class="bg-primary hover:bg-[#e56340] text-white text-sm font-bold tracking-[0.2px] px-[40px] py-[15px] rounded-[5px] transition">
+        <div class="w-full sm:w-auto flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-[10px]">
+          <a href="#" class="w-full sm:w-auto text-center bg-[#FC724D] hover:bg-[#e56340] text-white text-sm font-bold tracking-[0.2px] px-6 sm:px-[40px] py-3.5 sm:py-[15px] rounded-[5px] transition">
             Join Us
           </a>
-          <a href="#" class="border border-primary text-white hover:bg-primary/20 text-sm font-bold tracking-[0.2px] px-[40px] py-[15px] rounded-[5px] transition">
+          <a href="#" class="w-full sm:w-auto text-center border border-[#FC724D] text-white hover:bg-[#FC724D]/20 text-sm font-bold tracking-[0.2px] px-6 sm:px-[40px] py-3.5 sm:py-[15px] rounded-[5px] transition">
             Learn More
           </a>
         </div>
       </div>
 
-      <!-- Right Column (Doctor Image - Exact Size & Bottom Alignment) -->
+      <!-- Right Column (Doctor Image) -->
       <div class="w-full lg:w-[660px] flex justify-center lg:justify-end">
         <img 
           src="./images/hero-doctor.png" 
           alt="Doctor Care" 
-          class="w-full max-w-[660px] lg:w-[660px] lg:max-w-none lg:-mr-10 lg:mt-4 h-auto object-contain"
+          class="w-full max-w-[380px] sm:max-w-[540px] lg:w-[660px] lg:max-w-none lg:-mr-10 lg:mt-4 h-auto object-contain"
         />
       </div>
 
-
     </div>
   </header>
-  <!-- SECTION 2: SEE OUR IMPRESSIONS -->
-  <section class="w-full bg-[#26335D] py-[160px] px-6">
-    <div class="max-w-[1050px] mx-auto flex flex-col items-center gap-[80px]">
+  <!-- PART 2: RESPONSIVE SECTION 2 (SEE OUR IMPRESSIONS) -->
+  <section class="w-full bg-[#26335D] py-16 sm:py-24 lg:py-[160px] px-4 sm:px-6">
+    <div class="max-w-[1050px] mx-auto flex flex-col items-center gap-10 sm:gap-14 lg:gap-[80px]">
       
       <!-- Section Header -->
-      <div class="max-w-[692px] text-center flex flex-col items-center gap-[10px]">
-        <h6 class="text-[14px] font-bold leading-[24px] tracking-[0.2px] text-[#FC724D]">
+      <div class="w-full max-w-[692px] text-center flex flex-col items-center gap-[10px]">
+        <h6 class="text-xs sm:text-[14px] font-bold leading-[24px] tracking-[0.2px] text-[#FC724D]">
           Practice Advice
         </h6>
-        <h2 class="text-3xl sm:text-[40px] font-bold leading-tight sm:leading-[50px] tracking-[0.2px] text-white">
+        <h2 class="text-2xl sm:text-3xl lg:text-[40px] font-bold leading-tight lg:leading-[50px] tracking-[0.2px] text-white">
           See Our Impressions
         </h2>
-        <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-white max-w-[469px]">
+        <p class="text-xs sm:text-[14px] font-normal leading-[20px] tracking-[0.2px] text-white max-w-[469px]">
           Problems trying to resolve the conflict between <br class="hidden sm:inline" />
           the two major realms of Classical physics: Newtonian mechanics
         </p>
       </div>
 
-      <!-- 2 Cards Row -->
-      <div class="w-full flex flex-wrap justify-center gap-[30px]">
+      <!-- 2 Responsive Cards Row -->
+      <div class="w-full flex flex-col sm:flex-row flex-wrap items-center justify-center gap-6 sm:gap-[30px]">
         
         <!-- Card 1: Emergency Case -->
-        <div class="w-full sm:w-[328px] bg-white px-[40px] py-[35px] flex flex-col items-center text-center gap-[20px] shadow-lg">
+        <div class="w-full max-w-[328px] bg-white px-6 sm:px-[40px] py-8 sm:py-[35px] flex flex-col items-center text-center gap-[20px] shadow-lg">
           <img 
-            src="./images/icon cool-icon-15.png"
+            src="./images/icon cool-icon-15.png" 
             alt="Emergency Case" 
-            class="w-[72px] h-[72px] object-contain"
+            class="w-[64px] h-[64px] sm:w-[72px] sm:h-[72px] object-contain"
           />
           <h5 class="text-[16px] font-bold leading-[24px] tracking-[0.1px] text-[#252B42]">
             Emergency Case
           </h5>
-          <!-- Red Divider Line (50px x 2px) -->
           <div class="w-[50px] h-[2px] bg-[#E74040]"></div>
-          <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-[#737373] max-w-[136px]">
+          <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-[#737373] max-w-[160px]">
             The gradual accumulation and small-scale..
           </p>
         </div>
 
         <!-- Card 2: Quick examination -->
-        <div class="w-full sm:w-[328px] bg-white px-[40px] py-[35px] flex flex-col items-center text-center gap-[20px] shadow-lg">
+        <div class="w-full max-w-[328px] bg-white px-6 sm:px-[40px] py-8 sm:py-[35px] flex flex-col items-center text-center gap-[20px] shadow-lg">
           <img 
-            src="./images/icon cool-icon-16.png"
+            src="./images/icon cool-icon-16.png" 
             alt="Quick examination" 
-            class="w-[72px] h-[72px] object-contain"
+            class="w-[64px] h-[64px] sm:w-[72px] sm:h-[72px] object-contain"
           />
           <h5 class="text-[16px] font-bold leading-[24px] tracking-[0.1px] text-[#252B42]">
             Quick examination
           </h5>
-          <!-- Red Divider Line (50px x 2px) -->
           <div class="w-[50px] h-[2px] bg-[#E74040]"></div>
-          <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-[#737373] max-w-[136px]">
+          <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-[#737373] max-w-[160px]">
             The gradual accumulation and small-scale..
           </p>
         </div>
@@ -157,29 +173,29 @@
 
     </div>
   </section>
-  <!-- SECTION 3: OUR DEPARTMENT -->
-  <section class="w-full bg-[#26335D] py-[160px] px-6">
-    <div class="max-w-[1050px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-12">
+  <!-- PART 3: RESPONSIVE SECTION 3 (OUR DEPARTMENT) -->
+  <section class="w-full bg-[#26335D] py-16 sm:py-24 lg:py-[160px] px-4 sm:px-6">
+    <div class="max-w-[1050px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-10 lg:gap-12">
       
-      <!-- Left Column (Doctors Image Group) -->
+      <!-- Left Column (Doctors Image Group - Exact Filename col-md-6.png) -->
       <div class="w-full lg:w-[556px] flex justify-center lg:justify-start">
         <img 
-          src="./images/col-md-6.png"
+          src="./images/col-md-6.png" 
           alt="Our Department" 
-          class="w-full max-w-[556px] h-auto object-contain"
+          class="w-full max-w-[380px] sm:max-w-[480px] lg:max-w-[556px] h-auto object-contain"
         />
       </div>
 
       <!-- Right Column (Text & Learn More Link) -->
-      <div class="w-full lg:w-[381px] flex flex-col items-start gap-[35px]">
+      <div class="w-full lg:w-[381px] flex flex-col items-center text-center lg:items-start lg:text-left gap-5 sm:gap-[35px]">
         <!-- Red Bar (94px x 7px) -->
         <div class="w-[94px] h-[7px] bg-[#E74040]"></div>
 
-        <h2 class="text-3xl sm:text-[40px] font-bold leading-tight sm:leading-[50px] tracking-[0.2px] text-white">
+        <h2 class="text-2xl sm:text-3xl lg:text-[40px] font-bold leading-tight lg:leading-[50px] tracking-[0.2px] text-white">
           Our Department
         </h2>
 
-        <p class="text-[14px] font-bold leading-[20px] tracking-[0.2px] text-white max-w-[353px]">
+        <p class="text-xs sm:text-[14px] font-bold leading-[20px] tracking-[0.2px] text-white max-w-[353px]">
           Problems trying to resolve the conflict between the two major realms of Classical physics: Newtonian mechanics
         </p>
 
@@ -191,6 +207,267 @@
 
     </div>
   </section>
+  <!-- PART 4: RESPONSIVE SECTION 4 (PRODUCT CARDS) -->
+  <section class="w-full bg-[#26335D] py-16 sm:py-24 lg:py-[160px] px-4 sm:px-6">
+    <div class="max-w-[1050px] mx-auto flex flex-col items-center gap-10 sm:gap-14 lg:gap-[80px]">
+      
+      <!-- Section Header -->
+      <div class="w-full max-w-[692px] text-center flex flex-col items-center gap-[10px]">
+        <h6 class="text-xs sm:text-[14px] font-bold leading-[24px] tracking-[0.2px] text-[#FC724D]">
+          Practice Advice
+        </h6>
+        <h2 class="text-2xl sm:text-3xl lg:text-[40px] font-bold leading-tight lg:leading-[50px] tracking-[0.2px] text-white">
+          See Our Impressions
+        </h2>
+        <p class="text-xs sm:text-[14px] font-normal leading-[20px] tracking-[0.2px] text-white max-w-[469px]">
+          Problems trying to resolve the conflict between <br class="hidden sm:inline" />
+          the two major realms of Classical physics: Newtonian mechanics
+        </p>
+      </div>
 
-</body>
-</html>
+      <!-- 2 Product Cards Row -->
+      <div class="w-full flex flex-col md:flex-row items-center md:items-stretch justify-center gap-8 sm:gap-[30px]">
+        
+        <!-- Card 1 -->
+        <div class="w-full max-w-[348px] bg-white flex flex-col overflow-hidden shadow-lg">
+          <img src="./images/image no 1.png" alt="Best dental surgeons" class="w-full h-[260px] sm:h-[300px] object-cover" />
+          <div class="flex-1 p-5 sm:px-[25px] sm:pt-[25px] sm:pb-[35px] flex flex-col items-start gap-[10px]">
+            <div class="w-full flex items-center justify-between gap-2">
+              <span class="text-xs sm:text-[14px] font-bold text-[#FC724D]">English Departement</span>
+              <span class="bg-[#26335D] text-white text-[12px] px-[8px] py-[4px] rounded-[20px] inline-flex items-center gap-[5px]">
+                <span class="text-[#FFCE31]">&#9733;</span> 4.9
+              </span>
+            </div>
+            <h5 class="text-[16px] font-bold text-[#252B42]">Best dental surgeons</h5>
+            <p class="text-[14px] leading-[20px] text-[#737373]">
+              We focus on ergonomics and meeting you where you work. It's only a keystroke away.
+            </p>
+            <div class="flex items-center gap-[10px] py-[5px] text-[#737373] text-[14px] font-bold">
+              <span>&#8681;</span> <span>15 Sales</span>
+            </div>
+            <div class="flex items-center gap-[5px] py-[5px] text-[16px] font-bold">
+              <span class="text-[#BDBDBD]">$16.48</span>
+              <span class="text-[#0061FF]">$6.48</span>
+            </div>
+            <a href="#" class="mt-auto border border-[#FC724D] text-[#FC724D] hover:bg-[#FC724D] hover:text-white text-[14px] font-bold px-[20px] py-[10px] rounded-[37px] inline-flex items-center gap-[10px] transition">
+              <span>Learn More</span> <span>&rsaquo;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="w-full max-w-[348px] bg-white flex flex-col overflow-hidden shadow-lg">
+          <img src="./images/image no 2.png" alt="Health Queries" class="w-full h-[260px] sm:h-[300px] object-cover" />
+          <div class="flex-1 p-5 sm:px-[25px] sm:pt-[25px] sm:pb-[35px] flex flex-col items-start gap-[10px]">
+            <div class="w-full flex items-center justify-between gap-2">
+              <span class="text-xs sm:text-[14px] font-bold text-[#FC724D]">English Departement</span>
+              <span class="bg-[#26335D] text-white text-[12px] px-[8px] py-[4px] rounded-[20px] inline-flex items-center gap-[5px]">
+                <span class="text-[#FFCE31]">&#9733;</span> 4.9
+              </span>
+            </div>
+            <h5 class="text-[16px] font-bold text-[#252B42]">Health Queries</h5>
+            <p class="text-[14px] leading-[20px] text-[#737373]">
+              We focus on ergonomics and meeting you where you work. It's only a keystroke away.
+            </p>
+            <div class="flex items-center gap-[10px] py-[5px] text-[#737373] text-[14px] font-bold">
+              <span>&#8681;</span> <span>15 Sales</span>
+            </div>
+            <div class="flex items-center gap-[5px] py-[5px] text-[16px] font-bold">
+              <span class="text-[#BDBDBD]">$16.48</span>
+              <span class="text-[#0061FF]">$6.48</span>
+            </div>
+            <a href="#" class="mt-auto border border-[#FC724D] text-[#FC724D] hover:bg-[#FC724D] hover:text-white text-[14px] font-bold px-[20px] py-[10px] rounded-[37px] inline-flex items-center gap-[10px] transition">
+              <span>Learn More</span> <span>&rsaquo;</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- PART 5A: RESPONSIVE SECTION 5 (TESTIMONIALS) -->
+  <section class="w-full bg-[#26335D] py-16 sm:py-24 lg:py-[160px] overflow-hidden">
+    <div class="max-w-[1050px] mx-auto px-4 sm:px-6 flex flex-col items-center">
+      
+      <!-- Section Header -->
+      <div class="w-full max-w-[750px] text-center flex flex-col items-center gap-[10px]">
+        <h6 class="text-xs sm:text-[14px] font-bold leading-[24px] tracking-[0.2px] text-[#FC724D]">
+          Practice Advice
+        </h6>
+        <h2 class="text-2xl sm:text-3xl lg:text-[40px] font-bold leading-tight lg:leading-[50px] tracking-[0.2px] text-white lg:whitespace-nowrap">
+          Each and every client is important
+        </h2>
+        <p class="text-xs sm:text-[14px] font-normal leading-[20px] tracking-[0.2px] text-white max-w-[469px]">
+          Problems trying to resolve the conflict between <br class="hidden sm:inline" />
+          the two major realms of Classical physics: Newtonian mechanics
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Responsive Carousel Row with Slim 3px White Strips -->
+    <div class="mt-12 sm:mt-16 lg:mt-[96px] w-full px-4 xl:px-0 flex justify-center">
+      <div class="w-full xl:w-auto flex flex-col lg:flex-row items-center lg:items-stretch justify-center gap-6 lg:gap-[18px]">
+        
+        <!-- Left Slim White Strip (3px on xl screens) -->
+        <div class="hidden xl:block w-[3px] bg-white shrink-0"></div>
+
+        <!-- Center Card 1 -->
+        <div class="w-full max-w-[501px] lg:w-[501px] bg-white pt-[25px] px-5 sm:px-[25px] flex flex-col items-center text-center shadow-lg shrink-0">
+          <img 
+            src="./images/client-1.png" 
+            alt="Regina Miles" 
+            class="w-[110px] h-[110px] sm:w-[128px] sm:h-[128px] rounded-full object-cover"
+          />
+          <div class="p-6 sm:p-[30px] flex flex-col items-center gap-[15px]">
+            <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-[#737373] max-w-[220px] sm:max-w-[159px]">
+              Slate helps you see how many more days you need to work to reach your financial goal for the month and year.
+            </p>
+            <div class="flex items-center gap-[5px] text-[#F3CD03] text-lg">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9734;</span>
+            </div>
+            <div class="px-[25px] flex flex-col items-center gap-[5px]">
+              <h5 class="text-[16px] font-bold leading-[24px] tracking-[0.1px] text-[#252B42]">Regina Miles</h5>
+              <h6 class="text-[14px] font-bold leading-[24px] tracking-[0.2px] text-[#737373]">Designer</h6>
+            </div>
+          </div>
+        </div>
+
+        <!-- Center Card 2 -->
+        <div class="w-full max-w-[501px] lg:w-[501px] bg-white pt-[25px] px-5 sm:px-[25px] flex flex-col items-center text-center shadow-lg shrink-0">
+          <img 
+            src="./images/client-2.png" 
+            alt="Regina Miles" 
+            class="w-[110px] h-[110px] sm:w-[128px] sm:h-[128px] rounded-full object-cover"
+          />
+          <div class="p-6 sm:p-[30px] flex flex-col items-center gap-[15px]">
+            <p class="text-[14px] font-normal leading-[20px] tracking-[0.2px] text-[#737373] max-w-[220px] sm:max-w-[159px]">
+              Slate helps you see how many more days you need to work to reach your financial goal for the month and year.
+            </p>
+            <div class="flex items-center gap-[5px] text-[#F3CD03] text-lg">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9734;</span>
+            </div>
+            <div class="px-[25px] flex flex-col items-center gap-[5px]">
+              <h5 class="text-[16px] font-bold leading-[24px] tracking-[0.1px] text-[#252B42]">Regina Miles</h5>
+              <h6 class="text-[14px] font-bold leading-[24px] tracking-[0.2px] text-[#737373]">Designer</h6>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Slim White Strip (3px on xl screens) -->
+        <div class="hidden xl:block w-[3px] bg-white shrink-0"></div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PART 5B: RESPONSIVE SECTION 6 (FAQ) -->
+  <section class="w-full bg-[#26335D] py-16 sm:py-20 lg:py-[80px] px-4 sm:px-6">
+    <div class="max-w-[1059px] mx-auto flex flex-col items-center gap-8 sm:gap-[50px]">
+      
+      <!-- Section Header -->
+      <div class="w-full max-w-[607px] py-4 sm:py-[45px] text-center flex flex-col items-center gap-[10px]">
+        <h2 class="text-2xl sm:text-3xl lg:text-[40px] font-bold leading-tight lg:leading-[50px] tracking-[0.2px] text-white">
+          FAQ
+        </h2>
+        <p class="text-xs sm:text-[14px] font-bold leading-[20px] tracking-[0.2px] text-white max-w-[472px]">
+          Problems trying to resolve the conflict between <br class="hidden sm:inline" />
+          the two major realms of Classical physics: Newtonian mechanics
+        </p>
+      </div>
+
+      <!-- 3x3 Responsive FAQ Grid -->
+      <div class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-[30px]">
+        
+        <!-- Card 1 -->
+        <div class="w-full bg-white rounded-[9px] p-5 sm:p-[25px] flex items-start gap-4 sm:gap-[20px]">
+          <span class="text-[#FC724D] font-bold text-lg leading-6 shrink-0">&rsaquo;</span>
+          <div class="flex flex-col gap-[5px]">
+            <h5 class="text-[16px] font-normal leading-[24px] tracking-[0.1px] text-[#252B42]">the quick fox jumps over the lazy dog</h5>
+            <h6 class="text-[14px] font-normal leading-[24px] tracking-[0.2px] text-[#737373]">Things on a very small scale behave like nothing</h6>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="w-full bg-white rounded-[9px] p-5 sm:p-[25px] flex items-start gap-4 sm:gap-[20px]">
+          <span class="text-[#FC724D] font-bold text-lg leading-6 shrink-0">&rsaquo;</span>
+          <div class="flex flex-col gap-[5px]">
+            <h5 class="text-[16px] font-normal leading-[24px] tracking-[0.1px] text-[#252B42]">the quick fox jumps over the lazy dog</h5>
+            <h6 class="text-[14px] font-normal leading-[24px] tracking-[0.2px] text-[#737373]">Things on a very small scale behave like nothing</h6>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="w-full bg-white rounded-[9px] p-5 sm:p-[25px] flex items-start gap-4 sm:gap-[20px]">
+          <span class="text-[#FC724D] font-bold text-lg leading-6 shrink-0">&rsaquo;</span>
+          <div class="flex flex-col gap-[5px]">
+            <h5 class="text-[16px] font-normal leading-[24px] tracking-[0.1px] text-[#252B42]">the quick fox jumps over the lazy dog</h5>
+            <h6 class="text-[14px] font-normal leading-[24px] tracking-[0.2px] text-[#737373]">Things on a very small scale behave like nothing</h6>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="w-full bg-white rounded-[9px] p-5 sm:p-[25px] flex items-start gap-4 sm:gap-[20px]">
+          <span class="text-[#FC724D] font-bold text-lg leading-6 shrink-0">&rsaquo;</span>
+          <div class="flex flex-col gap-[5px]">
+            <h5 class="text-[16px] font-normal leading-[24px] tracking-[0.1px] text-[#252B42]">the quick fox jumps over the lazy dog</h5>
+            <h6 class="text-[14px] font-normal leading-[24px] tracking-[0.2px] text-[#737373]">Things on a very small scale behave like</h6>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="w-full bg-white rounded-[9px] p-5 sm:p-[25px] flex items-start gap-4 sm:gap-[20px]">
+          <span class="text-[#FC724D] font-bold text-lg leading-6 shrink-0">&rsaquo;</span>
+          <div class="flex flex-col gap-[5px]">
+            <h5 class="text-[16px] font-normal leading-[24px] tracking-[0.1px] text-[#252B42]">the quick fox jumps over the lazy dog</h5>
+            <h6 class="text-[14px] font-normal leading-[24px] tracking-[0.2px] text-[#737373]">Things on a very small scale behave like</h6>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="w-full bg-white rounded-[9px] p-5 sm:p-[25px] flex items-start gap-4 sm:gap-[20px]">
+          <span class="text-[#FC724D] font-bold text-lg leading-6 shrink-0">&rsaquo;</span>
+          <div class="flex flex-col gap-[5px]">
+            <h5 class="text-[16px] font-normal leading-[24px] tracking-[0.1px] text-[#252B42]">the quick fox jumps over the lazy dog</h5>
+            <h6 class="text-[14px] font-normal leading-[24px] tracking-[0.2px] text-[#737373]">Things on a very small scale behave like</h6>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="w-full bg-white rounded-[9px] p-5 sm:p-[25px] flex items-start gap-4 sm:gap-[20px]">
+          <span class="text-[#FC724D] font-bold text-lg leading-6 shrink-0">&rsaquo;</span>
+          <div class="flex flex-col gap-[5px]">
+            <h5 class="text-[16px] font-normal leading-[24px] tracking-[0.1px] text-[#252B42]">the quick fox jumps over the lazy dog</h5>
+            <h6 class="text-[14px] font-normal leading-[24px] tracking-[0.2px] text-[#737373]">Things on a very small scale behave like</h6>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="w-full bg-white rounded-[9px] p-5 sm:p-[25px] flex items-start gap-4 sm:gap-[20px]">
+          <span class="text-[#FC724D] font-bold text-lg leading-6 shrink-0">&rsaquo;</span>
+          <div class="flex flex-col gap-[5px]">
+            <h5 class="text-[16px] font-normal leading-[24px] tracking-[0.1px] text-[#252B42]">the quick fox jumps over the lazy dog</h5>
+            <h6 class="text-[14px] font-normal leading-[24px] tracking-[0.2px] text-[#737373]">Things on a very small scale behave like</h6>
+          </div>
+        </div>
+
+               <!-- Card 9 -->
+        <div class="w-full bg-white rounded-[9px] p-5 sm:p-[25px] flex items-start gap-4 sm:gap-[20px]">
+          <span class="text-[#FC724D] font-bold text-lg leading-6 shrink-0">&rsaquo;</span>
+          <div class="flex flex-col gap-[5px]">
+            <h5 class="text-[16px] font-normal leading-[24px] tracking-[0.1px] text-[#252B42]">the quick fox jumps over the lazy dog</h5>
+            <h6 class="text-[14px] font-normal leading-[24px] tracking-[0.2px] text-[#737373]">Things on a very small scale behave like</h6>
+          </div>
+        </div>
+
+
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
